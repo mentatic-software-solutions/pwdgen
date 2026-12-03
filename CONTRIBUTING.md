@@ -1,6 +1,6 @@
 # Feedback and contributions
 
-This repository welcomes PWDGEN Mobile documentation corrections, bug reports and improvement suggestions. It is currently private; material submitted during preparation may become public when the repository is published.
+This repository welcomes PWDGEN Mobile documentation corrections, bug reports and improvement suggestions. Issues, discussions and contributions here are public. A GitHub account is required to post; email is also available for private support.
 
 ## Report a problem
 

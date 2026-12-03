@@ -28,6 +28,6 @@ Review **Help > Security** and **Help > Privacy** before using personal data. Th
 
 ## Find help and report problems
 
-The installed app's Help is available offline. **Settings > About** shows the app version, and **Settings > Feedback** opens an email draft with the public app name and version. Sending email requires a connection.
+The installed app's Help is available offline. **Settings > About** shows the app version, and **Settings > Feedback** offers email support with the public app name and version in the subject. Updated app builds also provide direct GitHub links for bug reports, suggestions and discussions. GitHub posts are public and require a GitHub account; reading this guide does not. External links and sending email require a connection.
 
 When reporting a problem, include the app version/build and device/OS details. Use the [bug report form](https://github.com/mentatic-software-solutions/pwdgen/issues/new?template=bug-report.yml), [Discussions](https://github.com/mentatic-software-solutions/pwdgen/discussions), or [support email](mailto:support@messaging.mentatic.com). Follow the [feedback guidance](../CONTRIBUTING.md) to keep private values out of reports.

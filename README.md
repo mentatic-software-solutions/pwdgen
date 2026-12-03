@@ -20,7 +20,7 @@ Generating a password does not guarantee it will meet a particular website's rul
 
 PWDGEN Mobile is in testing for iPhone, iPad and Android. Apple testers install through TestFlight; Android testers use the Google Play testing track. Access depends on the tester invitation and account. A public store release has not been announced.
 
-This repository is currently private while its product documentation and feedback channels are prepared for public release. Repository access and app-testing access are separate. Installation packages and application source are not hosted here.
+This product documentation and feedback repository is public for testing. Public documentation does not mean the app has been released in either store. Repository access and app-testing access are separate. Installation packages and application source are not hosted here.
 
 ## Help, privacy and feedback
 
@@ -28,9 +28,9 @@ Start with the [getting-started guide](docs/getting-started.md). The installed a
 
 For ordinary problems, use the [bug report form](https://github.com/mentatic-software-solutions/pwdgen/issues/new?template=bug-report.yml). For questions or early ideas, use [Discussions](https://github.com/mentatic-software-solutions/pwdgen/discussions). For private support, email [support@messaging.mentatic.com](mailto:support@messaging.mentatic.com). See [feedback guidance](CONTRIBUTING.md) and [security reporting](SECURITY.md).
 
-Use made-up algorithms and seeds for reports. Never submit personal algorithms, generated passwords, encryption keys or screenshots containing them. Reports visible to repository collaborators during preparation may become public when the repository is published.
+Use made-up algorithms and seeds for reports. Never submit personal algorithms, generated passwords, encryption keys or screenshots containing them. GitHub issues and discussions are public and require a GitHub account to post. Email is available for private support or if you do not have a GitHub account.
 
-The designated public PWDGEN Mobile privacy-policy address is <https://mentatic.com/personal-password-algorithm/privacy>. That website destination is being corrected before public release. Use **Help > Privacy** in the app for the existing offline privacy information.
+Read the [PWDGEN Mobile privacy policy](https://mentatic.com/personal-password-algorithm/privacy) on the Mentatic website, or use **Help > Privacy** in the app for offline privacy information. Opening GitHub uses GitHub's services and privacy practices; anything you choose to post in issues or discussions is public.
 
 ## About this repository
 

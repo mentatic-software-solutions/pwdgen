@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Search existing requests first. Use Discussions for early ideas or questions.
-        Requests may become public when the repository is published. Do not include personal algorithms, seeds, passwords or encryption keys.
+        Requests and attachments submitted here are public. Do not include personal algorithms, seeds, passwords or encryption keys.
   - type: textarea
     id: problem
     attributes:

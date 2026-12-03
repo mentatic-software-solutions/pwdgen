@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Search existing issues first. Reports are visible to repository collaborators now and may become public when the repository is published.
+        Search existing issues first. Reports and attachments submitted here are public.
         Use fictional algorithms and inputs. Never include personal algorithms, seeds, passwords or encryption keys. Remove private data from screenshots.
         For suspected vulnerabilities, use the private email route in SECURITY.md.
   - type: input
