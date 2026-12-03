@@ -1,0 +1,75 @@
+name: Bug report
+description: Report PWDGEN Mobile behavior that is not working as expected.
+title: "[Bug]: "
+labels: [bug, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search existing issues first. Reports are visible to repository collaborators now and may become public when the repository is published.
+        Use fictional algorithms and inputs. Never include personal algorithms, seeds, passwords or encryption keys. Remove private data from screenshots.
+        For suspected vulnerabilities, use the private email route in SECURITY.md.
+  - type: input
+    id: version
+    attributes:
+      label: App version and build
+      description: Check Settings > About and the TestFlight or Google Play build information if available.
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - iPhone
+        - iPad
+        - Android
+        - Browser preview
+        - Other or unsure
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Device and operating system
+      description: Device model, OS version, and browser name/version if using the browser preview.
+    validations:
+      required: true
+  - type: dropdown
+    id: channel
+    attributes:
+      label: Installation channel
+      options:
+        - TestFlight
+        - Google Play testing
+        - App Store
+        - Google Play public release
+        - Browser preview
+        - Other or unsure
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Use a practice algorithm and made-up inputs. Include how often it happens.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Include error text only after removing private values.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Additional context or sanitized screenshots
+      description: Optional. Do not attach personal algorithm files, seeds, passwords or encryption keys.

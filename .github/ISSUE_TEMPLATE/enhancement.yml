@@ -1,0 +1,29 @@
+name: Enhancement request
+description: Suggest a focused improvement to PWDGEN Mobile.
+title: "[Enhancement]: "
+labels: [enhancement, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search existing requests first. Use Discussions for early ideas or questions.
+        Requests may become public when the repository is published. Do not include personal algorithms, seeds, passwords or encryption keys.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the user task and what makes it difficult.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: Explain how you would like the app to behave.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or additional context
+      description: Optional. Include device or platform details if relevant.

@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and community discussion
+    url: https://github.com/mentatic-software-solutions/pwdgen/discussions
+    about: Ask about using PWDGEN Mobile or discuss an early idea.
+  - name: Private support and security concerns
+    url: https://github.com/mentatic-software-solutions/pwdgen/blob/main/SECURITY.md
+    about: Find the private email contact for sensitive concerns.
+  - name: Getting started
+    url: https://github.com/mentatic-software-solutions/pwdgen/blob/main/docs/getting-started.md
+    about: Read installation, practice-algorithm and feedback guidance.
